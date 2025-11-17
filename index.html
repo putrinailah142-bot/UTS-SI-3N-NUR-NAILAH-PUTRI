@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Royal Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <h2 class="logo">Royal Dashboard</h2>
+    <nav>
+  <a id="menu-home" class="active" data-page="home">Home</a>
+  <a id="menu-mahasiswa" data-page="mahasiswa">Mahasiswa</a>
+  <a id="menu-kelas" data-page="kelas">Kelas</a>
+  <a id="menu-aktifitas" data-page="aktifitas">Aktifitas</a>
+  <a id="menu-statistik" data-page="statistik">Statistik</a>
+  <a id="menu-dokumen" data-page="dokumen">Dokumen</a>
+  <a id="menu-settings" data-page="settings">Settings</a>
+  <a class="signout">Sign Out</a>
+</nav>
+
+  </aside>
+
+  <main class="main-content">
+    <div class="top-row">
+      <input class="search" placeholder="Cari Kelas, Dokumen, Aktifitas dll..." />
+    </div>
+
+    <header class="welcome">
+  <div class="welcome-text">
+
+    <h1 id="header-title">
+      Selamat Datang, Nama Mahasiswa<span id="header-nama"></span><br/>
+      <span class="kelas" id="header-kelas"></span>
+    </h1>
+
+    <p class="lead" id="header-desc">
+      Kamu memiliki Statistik, 3 Frogres Kelas, 4 Aktifitas Selanjutnya dan 3 Lampiran Dokumen yang ada pada aplikasi ini.
+    </p>
+  </div>
+
+  <div class="welcome-avatar">
+    <img src="profil.jpeg" alt="Profil Mahasiswa" id="header-foto"/>
+  </div>
+</header>
+
+
+    <section class="grid-3">
+      <section class="card statistik-card">
+        <h3>Statistik Mahasiswa</h3>
+        <div class="chart-wrap">
+         <img src="statistik.jpeg" alt="Statistik Mahasiswa" class="statistik-foto">
+        </div>
+      </section>
+
+      <section class="card progress-card">
+        <h3>Progres Kelas</h3>
+        <ul>
+          <li><strong>Matakuliah A </strong><br/><span>78 Pendaftar</span></li>
+          <li><strong>Matakuliah B </strong><br/><span>30 Pendaftar</span></li>
+          <li><strong>Matakuliah C </strong><br/><span>40 Pendaftar</span></li>
+          <li><strong>Matakuliah D </strong><br/><span>10 Pendaftar</span></li>
+        </ul>
+      </section>
+
+      <section class="card activity-card">
+        <h3>Aktifitas Selanjutnya</h3>
+        <ul>
+          <li><strong>Perkuliahan Daring 1</strong><br/>Senin, 15 Januari 2025</li>
+          <li><strong>Perkuliahan Daring 1</strong><br/>Selasa, 15 Februari 2025</li>
+          <li><strong>Perkuliahan Daring 1</strong><br/>Rabu, 15 Maret 2025</li>
+          <li><strong>Perkuliahan Daring 1</strong><br/>Kamis, 15 April 2025</li>
+        </ul>
+      </section>
+    </section>
+
+    <section class="card lampiran-card">
+      <h3>Lampiran</h3>
+      <div class="lampiran-item">
+        <div class="lampiran-text"><strong>Lampiran Dokumen 1 - Matakuliah A | Tugas Bersama Perkuliahan Daring |</strong><div class="small"></div></div>
+        <a class="btn" href="#">Lihat Dokumen</a>
+      </div>
+      <div class="lampiran-item">
+        <div class="lampiran-text"><strong>Lampiran Dokumen 2 - Matakuliah B | Tugas Bersama Perkuliahan Daring |</strong><div class="small"></div></div>
+        <a class="btn" href="#">Lihat Dokumen</a>
+      </div>
+      <div class="lampiran-item">
+        <div class="lampiran-text"><strong>Lampiran Dokumen 3 - Matakuliah C | Tugas Bersama Perkuliahan Daring |</strong><div class="small"></div></div>
+        <a class="btn" href="#">Lihat Dokumen</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
